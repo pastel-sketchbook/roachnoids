@@ -1,0 +1,40 @@
+{
+  "name": "roachnoids",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "bun check && vite build",
+    "preview": "vite preview",
+    "type-check": "bun check",
+    "format": "biome format --write ./src ./scripts vite.config.ts",
+    "lint": "biome lint ./src ./scripts vite.config.ts",
+    "check:biome": "biome check --write ./src ./scripts vite.config.ts",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "test:cov": "bun test --coverage",
+    "check:all": "biome check src scripts vite.config.ts && bun test --coverage && bun check && vite build",
+    "gen:shot": "bun run scripts/capture.ts"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/orbitron": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/bun": "^1.4.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "daisyui": "^5.8.3",
+    "playwright": "^1.65.2",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.1"
+  }
+}
