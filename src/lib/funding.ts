@@ -18,9 +18,7 @@ export interface FundingState {
 }
 
 export type FundingAction =
-  | { type: 'pledge'; input: PledgeInput }
-  | { type: 'ambient'; at: number }
-  | { type: 'launch'; campaign: Campaign }
+  { type: 'pledge'; input: PledgeInput } | { type: 'ambient'; at: number } | { type: 'launch'; campaign: Campaign }
 
 export interface AmbientEvent {
   backer: string

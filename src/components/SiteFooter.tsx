@@ -51,7 +51,7 @@ export function SiteFooter() {
               <li>React 19 + Vite 8</li>
               <li>Tailwind 4 + daisyUI 5</li>
               <li>Canvas 2D patrol sim</li>
-              <li>Bun tests + Biome checks</li>
+              <li>Bun tests, fmt + lint</li>
             </ul>
             <p className="mt-5 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-slate-500">
               <GitBranch className="h-3.5 w-3.5" aria-hidden="true" />

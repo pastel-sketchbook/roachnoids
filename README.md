@@ -96,7 +96,7 @@ src/
 ```
 
 **Stack:** React 19 · Vite 8 · Tailwind CSS 4 + daisyUI 5 · Canvas 2D ·
-Bun test · Biome · Playwright (screenshots only)
+Bun test · Bun fmt/lint · Playwright (screenshots only)
 
 | Module | Responsibility |
 |---|---|
@@ -131,7 +131,7 @@ Bun test · Biome · Playwright (screenshots only)
 bun run check:all
 ```
 
-That single command runs Biome (lint + format checks), 46 Bun tests with
+That single command runs `bun lint` + `bun fmt --check`, 46 Bun tests with
 coverage, TypeScript type-checking, and a production Vite build. The test suite
 covers stock exhaustion, pledge guards, ambient determinism, builder math and
 naming, simulator stepping and caps, and seed/fact integrity.
@@ -144,8 +144,8 @@ naming, simulator stepping and caps, and seed/fact integrity.
 | `bun run test` | Run the Bun test suite |
 | `bun run test:watch` | Re-run tests on change |
 | `bun run test:cov` | Tests with coverage |
-| `bun run lint` | Biome lint |
-| `bun run format` | Biome format |
+| `bun run lint` | Bun built-in linter (`bun lint`) |
+| `bun run format` | Bun built-in formatter (`bun fmt`) |
 | `bun run type-check` | `bun check` |
 | `bun run check:all` | The whole gate |
 | `bun run gen:shot` | Desktop + mobile screenshots (dev server must be running; override with `SHOT_URL`) |

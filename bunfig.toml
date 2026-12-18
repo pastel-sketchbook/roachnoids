@@ -1,0 +1,15 @@
+# Bun 1.5+ built-in tooling configuration.
+# Formatting matches the previous Biome setup: single quotes, no semicolons,
+# double-quoted JSX attributes, trailing commas, 2-space indent, 120 columns.
+[fmt]
+semi = false
+singleQuote = true
+jsxSingleQuote = false
+trailingComma = "all"
+tabWidth = 2
+printWidth = 120
+
+# Biome used double quotes in CSS; keep that look for stylesheets.
+[[fmt.overrides]]
+files = ["**/*.css"]
+options = { singleQuote = false }

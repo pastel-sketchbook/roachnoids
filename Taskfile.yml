@@ -21,17 +21,17 @@ tasks:
 
   # --- Quality Gates ---
   check:all:
-    desc: "Run all quality gates (Biome check + Bun test coverage + type-check + build)"
+    desc: "Run all quality gates (Bun lint + format check + Bun test coverage + type-check + build)"
     cmds:
       - bun run check:all
 
   format:
-    desc: "Auto-format sources with Biome"
+    desc: "Auto-format sources with bun fmt"
     cmds:
       - bun run format
 
   lint:
-    desc: "Run Biome lint"
+    desc: "Run bun lint"
     cmds:
       - bun run lint
 

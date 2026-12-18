@@ -45,7 +45,7 @@ and adherence to TypeScript + React best practices.
   button equivalents, controls are labelled, focus is visible
 - Confirm the wow facts remain factual, clearly labelled, and pun-complete
 - Verify the app runs with **no secrets / no API keys** and no backend
-- Run `bun run check:all` (Biome lint + format + Bun test + type-check + build)
+- Run `bun run check:all` (Bun lint + fmt check + Bun test + type-check + build)
 
 ## SCOPE OF THIS REPOSITORY
 
@@ -131,7 +131,7 @@ roachnoids/
 ├── AGENTS.md                 # This file
 ├── Taskfile.yml              # Task runner: dev, build, check, test, capture
 ├── package.json              # bun managed
-├── biome.json                # Biome linter + formatter config
+├── bunfig.toml               # Bun fmt/lint config (style matches prior Biome)
 ├── tsconfig.json
 ├── vite.config.ts            # Vite + React + Tailwind plugin
 ├── index.html
@@ -299,7 +299,7 @@ roachnoids/
 | Fonts | Orbitron (display), Space Grotesk (body), JetBrains Mono (data) via @fontsource |
 | Campaign art | Local JPEG renders + `RobotArt` neon SVG schematics |
 | Simulator | Canvas 2D + deterministic fixed-step world |
-| Lint / format | Biome (no semicolons, single quotes) |
+| Lint / format | Bun 1.5 built-ins: `bun lint` / `bun fmt` (no semicolons, single quotes) |
 | Testing | Bun test |
 | Screenshots | Playwright via `scripts/capture.ts` |
 | Types | Strict TypeScript (`@/*` → `./src/*`) |
@@ -315,10 +315,10 @@ roachnoids/
 
 ### Quality Gates
 
-- `bun run check:all` — Biome check + Bun tests with coverage + `bun check` + production build
+- `bun run check:all` — `bun lint` + `bun fmt --check` + Bun tests with coverage + `bun check` + production build
 - `bun run build` — type-check + production Vite build (zero warnings)
 - `bun run gen:shot` — screenshot desktop + mobile while the dev server runs
-  (writes to `screenshots/`, ignored by Biome)
+  (writes to `screenshots/`, ignored by Bun fmt/lint via `.gitignore`)
 
 ### TypeScript
 
@@ -374,7 +374,7 @@ Use the following prefixes:
 - Does the design feel like a futuristic night lab rather than a generic template?
 - Are wow facts factual, sourced, clearly pun-labelled, and typo-free?
 - Is the app key-free, asset-local, and honest about being a demo?
-- Does `bun run check:all` pass (Biome + Bun test + type-check + build)?
+- Does `bun run check:all` pass (Bun lint/fmt + Bun test + type-check + build)?
 
 ## OUT OF SCOPE / ANTI-PATTERNS
 

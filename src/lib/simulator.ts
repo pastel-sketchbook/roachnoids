@@ -302,7 +302,7 @@ function registerCatch(world: SimWorld, robot: SimRobot, roach: SimRoach, caught
 
 function moveRobot(world: SimWorld, robot: SimRobot, caught: Set<number>, step: number): void {
   const target = nearestRoach(world, robot, caught)
-  let desiredAngle = robot.wanderAngle
+  let desiredAngle: number
 
   if (target) {
     desiredAngle = Math.atan2(target.y - robot.y, target.x - robot.x)

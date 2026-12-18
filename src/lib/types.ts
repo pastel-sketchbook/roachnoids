@@ -57,8 +57,7 @@ export interface RewardTier {
 }
 
 export type CampaignArt =
-  | { kind: 'image'; src: string; alt: string }
-  | { kind: 'schematic'; paletteId: PaletteId; variant: DoctrineId }
+  { kind: 'image'; src: string; alt: string } | { kind: 'schematic'; paletteId: PaletteId; variant: DoctrineId }
 
 export interface Campaign {
   id: string
